@@ -11,7 +11,7 @@ import type { Commit, Repo } from "@/types/integrations";
  * everything else in this publication.
  *
  * Read from the GitHub API once, on 2 September 2026, and accurate as of that
- * date. Refreshing it means editing this file.
+ * date (topics refreshed 12 December 2026). Refreshing it means editing this file.
  *
  * Order is the printed order. The guitar work leads on purpose.
  */
@@ -58,7 +58,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2026-07-25T09:23:10Z",
     updatedAt: "2026-07-25T09:23:17Z",
-    topics: [],
+    topics: ["desktop-app", "football", "java", "oop", "swing", "tournament-simulation"],
     archived: false,
   },
   {
@@ -73,7 +73,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2026-07-25T09:12:48Z",
     updatedAt: "2026-07-25T09:13:14Z",
-    topics: [],
+    topics: ["2d-game", "collision-detection", "computer-graphics", "cpp", "game", "glut", "opengl", "shooter-game"],
     archived: false,
   },
   {
@@ -88,7 +88,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2026-07-25T09:15:27Z",
     updatedAt: "2026-07-25T09:16:33Z",
-    topics: [],
+    topics: ["computer-graphics", "cpp", "glut", "opengl", "transformations"],
     archived: false,
   },
   {
@@ -103,7 +103,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2025-01-29T11:11:29Z",
     updatedAt: "2025-01-29T11:12:58Z",
-    topics: [],
+    topics: ["2d-game", "collision-detection", "computer-graphics", "cpp", "game", "glut", "opengl", "vector-math"],
     archived: false,
   },
   {
@@ -118,7 +118,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2025-01-28T18:08:24Z",
     updatedAt: "2025-01-28T18:08:27Z",
-    topics: [],
+    topics: ["admin-panel", "content-management", "css", "jquery", "music", "mysql", "pdo", "php", "web-app"],
     archived: false,
   },
   {
@@ -133,7 +133,7 @@ export const REPOSITORIES: Repo[] = [
     forks: 0,
     pushedAt: "2024-05-22T12:21:39Z",
     updatedAt: "2025-01-28T18:07:50Z",
-    topics: ["css", "html"],
+    topics: ["css", "frontend", "html", "javascript", "jquery", "travel", "trip-planner"],
     archived: false,
   },
 ];
