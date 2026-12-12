@@ -133,12 +133,8 @@ export async function getResolvedProjects(): Promise<ResolvedProject[]> {
     );
 
   // getAllProjects already sorts by `order` then date, so the MDX-only tail
-  // arrives in its intended sequence and simply follows the repositories —
-  // except a write-up marked `featured`, which leads the spread (newest work
-  // whose repository is private).
-  const lead = fromMdxOnly.filter((project) => project.featured);
-  const tail = fromMdxOnly.filter((project) => !project.featured);
-  return [...lead, ...fromRepos, ...tail];
+  // arrives in its intended sequence and simply follows the repositories.
+  return [...fromRepos, ...fromMdxOnly];
 }
 
 export async function getResolvedProject(
