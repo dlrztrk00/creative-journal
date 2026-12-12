@@ -1,0 +1,41 @@
+---
+title: soundbox
+idea: A guitar pedalboard in the browser — plug in a guitar and play through it.
+repo: guitar-sound-effects
+date: 2026-08-25
+summary: Every effect is Web Audio nodes wired by hand.
+---
+
+I saw a video where someone made distortion just by writing code, and wanted to
+know if I could do the same. soundbox is where that went: plug a guitar into an
+audio interface, open the page, and it processes the sound in real time while a
+spectrum moves with what you play.
+
+<Figure
+  src="/projects/guitar-sound-effects.jpg"
+  alt="soundbox: a guitar amp head and speaker cabinet on the left, a pedalboard of nine coloured pedals on the right."
+  ratio="2400 / 1480"
+  caption="fig. 01 — the rig, amp on the left, pedals on the right"
+/>
+
+## The pedals
+
+Nine of them, each with its own footswitch: an auto-wah that follows how hard
+you play, a clean boost, a compressor, an overdrive with soft, hard and fuzz
+characters, chorus, delay, phaser, flanger and tremolo. The amp adds a 3-band
+EQ, cabinet simulation, reverb, a noise gate and a limiter.
+
+No audio libraries: every effect is Web Audio nodes wired by hand, and the
+distortion is a waveshaper curve generated in code, run 4× oversampled.
+
+## The rest of the rig
+
+- A tuner, reading the raw input before any effect.
+- A spectrum and a spectrogram, to see what you're playing.
+- Artist presets: pick an artist, then a song, and the rig and faceplate change.
+- A/B: park two versions of a tone and flip between them, to compare by ear.
+- Share a tone: the whole rig encodes into the URL.
+- Record to MP3 or WAV, and a looper to play over yourself.
+
+[Try it](https://dlrztrk00.github.io/guitar-sound-effects/) — plug in a guitar
+and allow the microphone when it asks.
