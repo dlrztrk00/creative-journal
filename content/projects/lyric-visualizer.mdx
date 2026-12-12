@@ -1,0 +1,92 @@
+---
+title: Lyric Visualizer
+idea: A guitar plugin for Logic Pro that puts my lyrics on screen and makes them react to what I play.
+tech: ["C++", "JUCE"]
+date: 2026-12-09
+featured: true
+summary: Chords pick the colour, strums make it jump, distortion breaks the picture up.
+---
+
+An audio plugin (AU and VST3) that sits on the guitar track in Logic. I write
+the lyrics inside it; while I play, the line I'm on appears in a dialog box
+along the bottom of a pixel-art scene, under a 90s TV screen, with a cassette
+tape as the character.
+
+<Figure
+  src="/projects/lyric-visualizer-screen.jpg"
+  alt="The plugin while playing: a pixel-art cassette on night hills, a score and combo counter, the chord G, and a lyric line filling in letter by letter in the colours of the chords it was sung on."
+  ratio="16 / 9"
+  caption="fig. 01 — the screen, mid-line"
+/>
+
+## What the guitar does
+
+Everything on screen is driven by the audio, analysed as it plays:
+
+- **Chords pick the colour.** The whole scene changes palette, like an old
+  console changing levels. The root sets the hue on a 12-step wheel; minor is
+  the same hue, less saturated.
+- **Strums make it jump.** Sparks, a VHS tracking slip, a flash of static, and
+  the score and combo go up.
+- **Loudness sets the speed.** The hills scroll faster and the lyrics grow a
+  little.
+- **Distortion breaks it up.** Jagged hills, red split from blue, rows that
+  jitter.
+
+<Figure
+  src="/projects/lyric-visualizer-chords.jpg"
+  alt="Three frames side by side: C in red and orange, G in blue and purple, F in green and blue with jagged hills."
+  ratio="2400 / 445"
+  caption="fig. 02 — C, G and F"
+/>
+
+<Figure
+  src="/projects/lyric-visualizer-distorted.jpg"
+  alt="The scene played through fuzz: jagged hills, the cassette smeared by a VHS slip, red and blue split apart on the lyrics."
+  ratio="16 / 9"
+  caption="fig. 03 — the same scene through fuzz"
+/>
+
+## Lyrics
+
+The lyrics are written and timed inside the plugin: play the song, tap as each
+line starts. Times are kept in beats, so a line stays on its bar if the tempo
+changes, and everything is saved in the Logic project. On screen the line fills
+in letter by letter, and each letter keeps the colour of the chord it was sung
+on, so a finished line shows the chords under it.
+
+<Figure
+  src="/projects/lyric-visualizer-lyrics-panel.jpg"
+  alt="The lyrics panel on its SYNC page: four lines with their start times, the playing line framed in green, and TAP, UNDO and CLEAR ALL buttons."
+  ratio="16 / 9"
+  caption="fig. 04 — timing the lines"
+/>
+
+## The hard part: on time
+
+A chord has to be heard before it can be named, and the picture can't show
+what the plugin hasn't heard yet. Playing live, a chord change now shows about
+60 ms after the strum. For a recorded track there is a Playback mode: the
+plugin asks Logic for 0.75 s of latency, hears every strum ahead of time, and
+places each change on the strum itself, within a few milliseconds.
+
+Chord detection uses its own 8192-point FFT, folded into the twelve notes and
+matched against major and minor templates, with a bonus for the chord whose
+root is in the bass. Tested on ten real voicings, clean and overdriven, it
+names all ten.
+
+## Made to be recorded
+
+The window scales from its corner and stays pixel-sharp, and a clean view
+hides the controls, so the plugin can sit next to Logic and a camera in one
+screen recording.
+
+<Figure
+  src="/projects/lyric-visualizer-clean-view.jpg"
+  alt="Clean view: the same scene with the controls hidden; only score, hearts, chord, tone and lyrics remain."
+  ratio="16 / 9"
+  caption="fig. 05 — clean view, ready to record"
+/>
+
+Images are from the plugin's demo mode, not a real take. The code is private
+for now.

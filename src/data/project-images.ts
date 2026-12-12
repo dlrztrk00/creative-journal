@@ -18,6 +18,12 @@ export interface ProjectImage {
 }
 
 export const PROJECT_IMAGES: Record<string, ProjectImage> = {
+  "lyric-visualizer": {
+    src: asset("/projects/lyric-visualizer-screen.jpg"),
+    alt: "Lyric Visualizer: a pixel-art cassette on night hills under a VHS screen, with a lyric line filling in, letter by letter, in the colours of the chords.",
+    ratio: "1600 / 900",
+    caption: "fig. 01 — the screen, mid-line",
+  },
   "guitar-splitter": {
     src: asset("/projects/guitar-splitter.jpg"),
     alt: "GuitarSplit: a red cassette header above a mixer with one waveform lane per instrument — guitar, vocals, drums and bass — each with mute, solo, a fader and a save button.",

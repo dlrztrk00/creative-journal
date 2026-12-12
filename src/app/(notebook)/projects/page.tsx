@@ -50,7 +50,7 @@ export default async function ProjectsPage() {
   return (
     <NotebookPage
       spread={SPREAD}
-      meta={<Circled>GITHUB · {projects.length || "—"} REPOS</Circled>}
+      meta={<Circled>GITHUB · {projects.filter((project) => project.repo).length || "—"} REPOS</Circled>}
       note={latest ? `↳ last commit ${latest} · main` : undefined}
     >
       <Suspense fallback={null}>
