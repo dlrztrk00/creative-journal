@@ -14,8 +14,25 @@ import type { Commit, Repo } from "@/types/integrations";
  * date (topics refreshed 12 December 2026). Refreshing it means editing this file.
  *
  * Order is the printed order. The guitar work leads on purpose.
+ *
+ * lyric-visualizer added 12 December 2026, when it was made public.
  */
 export const REPOSITORIES: Repo[] = [
+  {
+    name: "lyric-visualizer",
+    fullName: "dlrztrk00/lyric-visualizer",
+    description: "AU/VST3 plugin: lyrics that react to your guitar, 90s TV + pixel-art look (JUCE)",
+    url: "https://github.com/dlrztrk00/lyric-visualizer",
+    homepage: null,
+    languages: [{ name: "C++", bytes: 107254 }, { name: "CMake", bytes: 1859 }],
+    primaryLanguage: "C++",
+    stars: 0,
+    forks: 0,
+    pushedAt: "2026-12-12T11:08:18Z",
+    updatedAt: "2026-12-12T11:15:34Z",
+    topics: ["audio-plugin", "audio-unit", "chord-detection", "cpp", "dsp", "fft", "guitar", "juce", "karaoke", "logic-pro", "lyrics", "music", "music-visualizer", "pixel-art", "vst3"],
+    archived: false,
+  },
   {
     name: "guitar-splitter",
     fullName: "dlrztrk00/guitar-splitter",
@@ -143,6 +160,12 @@ export const REPOSITORIES: Repo[] = [
  * line the projects spread prints. Same snapshot, same date as above.
  */
 export const LATEST_COMMITS: Record<string, Commit> = {
+  "lyric-visualizer": {
+    sha: "7b5b15aafe0a0267e5001f1e90ddfa1e094b2ca3",
+    message: "README: images up front (screen, chords, distortion, lyrics panel, clean view); demo snapshot options LV_SNAPSHOT, LV_CLEAN, LV_PANEL; demo loads its own lyrics",
+    url: "https://github.com/dlrztrk00/lyric-visualizer/commit/7b5b15aafe0a0267e5001f1e90ddfa1e094b2ca3",
+    committedAt: "2026-12-12T11:08:14Z",
+  },
   "guitar-splitter": {
     sha: "ef16026da5efabc965c83c84701a006bf71655a7",
     message: "Rewrite the README for someone who has never seen this",
