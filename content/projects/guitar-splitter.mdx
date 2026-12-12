@@ -1,0 +1,47 @@
+---
+title: GuitarSplit
+idea: Split a song into its instruments, mute the guitar, and play it yourself.
+repo: guitar-splitter
+date: 2026-08-30
+summary: A backing track built by subtraction, so it still sounds like the record.
+---
+
+Logic Pro's Stem Splitter runs only on Apple Silicon, and my Mac at the time was
+an Intel one. So I built my own: drop in a song, or paste a YouTube link, and
+get a mixer with one lane per instrument — mute the guitar and play over the
+rest, or solo it to work the part out by ear. Everything runs on the machine:
+no account, no upload, no service.
+
+<Figure
+  src="/projects/guitar-splitter.jpg"
+  alt="GuitarSplit: a red cassette header above a mixer with one waveform lane per instrument — guitar, vocals, drums and bass — each with mute, solo, a fader and a save button."
+  ratio="2300 / 2090"
+  caption="fig. 01 — the mixer, one lane per instrument"
+/>
+
+## The one idea worth reading about
+
+The separation is done by Demucs `htdemucs_6s`, the one widely available open
+model that gives guitar a track of its own. But a model doesn't take a song
+apart perfectly: the six tracks don't quite add back up to the record.
+
+So the mix isn't built by adding up the instruments you kept. It's built by
+subtracting the ones you turned down from the original master:
+
+```
+mix = original − Σ (1 − faderᵢ) × trackᵢ
+```
+
+Summing would throw away what the model can't account for; subtracting keeps
+it, reverb tails and all. On a real track that leftover sits about 23 dB below
+the mix, three quarters of it in the midrange — exactly where a backing track
+goes thin. And it's checkable: every fader at 100% gives back a file
+bit-for-bit identical to the original.
+
+## Running it on an Intel Mac
+
+PyTorch's last build for Intel Macs is 2.2.2, so the whole stack is pinned to
+Python 3.11; a plain `pip install demucs` fails there. Of the ~800 MB install,
+585 MB is PyTorch itself. Nothing else is in it: the server is Python's own
+`http.server`, the mixer is plain JavaScript, and a three-minute song separates
+in about three minutes on the CPU.
