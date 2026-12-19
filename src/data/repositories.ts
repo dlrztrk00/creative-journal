@@ -28,8 +28,8 @@ export const REPOSITORIES: Repo[] = [
     primaryLanguage: "C++",
     stars: 0,
     forks: 0,
-    pushedAt: "2026-12-12T11:20:25Z",
-    updatedAt: "2026-12-12T11:20:25Z",
+    pushedAt: "2026-12-19T09:54:03Z",
+    updatedAt: "2026-12-19T09:54:03Z",
     topics: ["audio-plugin", "audio-unit", "chord-detection", "cpp", "dsp", "fft", "guitar", "juce", "karaoke", "logic-pro", "lyrics", "music", "music-visualizer", "pixel-art", "vst3"],
     archived: false,
   },
@@ -161,10 +161,10 @@ export const REPOSITORIES: Repo[] = [
  */
 export const LATEST_COMMITS: Record<string, Commit> = {
   "lyric-visualizer": {
-    sha: "86b684c521f884aaa09d5458b49cc52e9f21059d",
-    message: "README: images up front (screen, chords, distortion, lyrics panel, clean view); demo snapshot options LV_SNAPSHOT, LV_CLEAN, LV_PANEL; demo loads its own lyrics",
-    url: "https://github.com/dlrztrk00/lyric-visualizer/commit/86b684c521f884aaa09d5458b49cc52e9f21059d",
-    committedAt: "2026-12-12T11:08:14Z",
+    sha: "004e3f4e82ae564a97cde323937c5f8f4144c1c5",
+    message: "README: shorter — what it does, how to use it, how it works, build and test; milestone detail left to the history",
+    url: "https://github.com/dlrztrk00/lyric-visualizer/commit/004e3f4e82ae564a97cde323937c5f8f4144c1c5",
+    committedAt: "2026-12-12T11:24:44Z",
   },
   "guitar-splitter": {
     sha: "ef16026da5efabc965c83c84701a006bf71655a7",
