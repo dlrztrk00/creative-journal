@@ -204,9 +204,9 @@ export const LATEST_COMMITS: Record<string, Commit> = {
     committedAt: "2026-08-30T10:31:19Z",
   },
   "guitar-sound-effects": {
-    sha: "c910917cf2ba105789879de3d0829cd6e30f08e7",
+    sha: "e620a5fcc9009b7e42f61d48161768e62d1749e4",
     message: "Remove unused Vite/React scaffold assets",
-    url: "https://github.com/dlrztrk00/guitar-sound-effects/commit/c910917cf2ba105789879de3d0829cd6e30f08e7",
+    url: "https://github.com/dlrztrk00/guitar-sound-effects/commit/e620a5fcc9009b7e42f61d48161768e62d1749e4",
     committedAt: "2026-08-25T19:43:41Z",
   },
   "son-kaset": {
