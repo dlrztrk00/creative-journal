@@ -1,0 +1,35 @@
+---
+title: Songprint
+idea: Drop a song on the page and get its fingerprint, as a poster.
+repo: songprint
+date: 2026-12-19
+summary: The same song always gives the same print. Another version keeps the shape and changes the lines.
+---
+
+A fingerprint drawn only from a song's notes and loudness.
+[Try it with one of your own](https://dlrztrk00.github.io/songprint/): the file
+never leaves your computer, and the poster can be saved as a PNG or an SVG.
+
+<Figure
+  src="/projects/songprint-six.jpg"
+  alt="Six fingerprints of my own songs. The three in the top row, all versions of one song, share an outline but have different lines; the three below each have their own shape and colour."
+  ratio="1500 / 1333"
+  caption="fig. 01 — six prints from my own songs; the top row is one song in three versions"
+/>
+
+## How to read one
+
+- **Centre to rim is time.** Each ridge is a moment. Click one to hear it.
+- **Direction is the note.** C is at the top and neighbours are a fifth apart,
+  so the print stretches towards the notes the song leans on.
+- **Thickness is loudness.** Quiet moments go thin or break up.
+- **Colour is the key.** It is an estimate, and it can be wrong.
+
+## How it works
+
+For each ridge the page measures how much of each of the twelve notes is
+sounding, using an 8192-point FFT. Those twelve amounts become a gap at every
+angle, and the gaps add up from the centre outwards, so the ridges bend around
+each other and never cross.
+
+It is a static page with no libraries, and the analysis runs in the browser.

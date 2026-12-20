@@ -16,6 +16,7 @@ import type { Commit, Repo } from "@/types/integrations";
  * Order is the printed order. The guitar work leads on purpose.
  *
  * lyric-visualizer added 12 December 2026, when it was made public.
+ * son-kaset and songprint added 20 December 2026.
  */
 export const REPOSITORIES: Repo[] = [
   {
@@ -61,6 +62,36 @@ export const REPOSITORIES: Repo[] = [
     pushedAt: "2026-08-25T19:43:43Z",
     updatedAt: "2026-08-30T10:38:05Z",
     topics: ["audio-effects", "audio-processing", "digital-signal-processing", "distortion", "dsp", "guitar", "guitar-pedal", "music", "react", "real-time-audio", "spectrum-analyzer", "typescript", "vite", "web-audio-api", "webaudio"],
+    archived: false,
+  },
+  {
+    name: "son-kaset",
+    fullName: "dlrztrk00/son-kaset",
+    description: "A small game about a cassette in a world that forgot music: find the scraps of tape by ear, mend them, bring the colour back.",
+    url: "https://github.com/dlrztrk00/son-kaset",
+    homepage: "https://dlrztrk00.github.io/son-kaset/",
+    languages: [{ name: "JavaScript", bytes: 39547 }, { name: "CSS", bytes: 3154 }, { name: "HTML", bytes: 1356 }],
+    primaryLanguage: "JavaScript",
+    stars: 0,
+    forks: 0,
+    pushedAt: "2026-12-20T10:21:58Z",
+    updatedAt: "2026-12-20T10:22:02Z",
+    topics: ["browser-game", "canvas", "game", "javascript", "music-game", "pixel-art", "puzzle-game", "web-audio-api"],
+    archived: false,
+  },
+  {
+    name: "songprint",
+    fullName: "dlrztrk00/songprint",
+    description: "Every song has a fingerprint: drop one, get a poster drawn from its notes and loudness. Runs in the browser.",
+    url: "https://github.com/dlrztrk00/songprint",
+    homepage: "https://dlrztrk00.github.io/songprint/",
+    languages: [{ name: "JavaScript", bytes: 19957 }, { name: "CSS", bytes: 2919 }, { name: "HTML", bytes: 2460 }],
+    primaryLanguage: "JavaScript",
+    stars: 0,
+    forks: 0,
+    pushedAt: "2026-12-19T09:52:21Z",
+    updatedAt: "2026-12-19T09:50:53Z",
+    topics: ["audio-analysis", "chroma", "fft", "generative-art", "javascript", "music-visualization", "poster", "svg", "web-audio-api"],
     archived: false,
   },
   {
@@ -177,6 +208,18 @@ export const LATEST_COMMITS: Record<string, Commit> = {
     message: "Remove unused Vite/React scaffold assets",
     url: "https://github.com/dlrztrk00/guitar-sound-effects/commit/c910917cf2ba105789879de3d0829cd6e30f08e7",
     committedAt: "2026-08-25T19:43:41Z",
+  },
+  "son-kaset": {
+    sha: "8db1cfb73b6a4c4115741e62277e801719cb4e99",
+    message: "README: link to the live game",
+    url: "https://github.com/dlrztrk00/son-kaset/commit/8db1cfb73b6a4c4115741e62277e801719cb4e99",
+    committedAt: "2026-12-20T10:21:51Z",
+  },
+  "songprint": {
+    sha: "8d21a495b077482fdac2742c25eaa446a60ca628",
+    message: "README: link to the live page",
+    url: "https://github.com/dlrztrk00/songprint/commit/8d21a495b077482fdac2742c25eaa446a60ca628",
+    committedAt: "2026-12-19T09:50:42Z",
   },
   "FootballManagementSystem": {
     sha: "daa8925c5b5ebb156aadf9097db805de2e044359",

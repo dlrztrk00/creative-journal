@@ -36,4 +36,16 @@ export const PROJECT_IMAGES: Record<string, ProjectImage> = {
     ratio: "2400 / 1480",
     caption: "fig. 01 — the rig, amp on the left, pedals on the right",
   },
+  "son-kaset": {
+    src: asset("/projects/son-kaset.jpg"),
+    alt: "Son Kaset: a grey pixel-art room with colour spreading out from a tape deck as it plays, and a cassette with legs standing beside it.",
+    ratio: "1600 / 900",
+    caption: "fig. 01 — the colour coming back",
+  },
+  songprint: {
+    src: asset("/projects/songprint.jpg"),
+    alt: "Songprint: one large green fingerprint drawn from a song, thick uneven ridges bending around each other from a small centre.",
+    ratio: "1200 / 1100",
+    caption: "fig. 01 — the print of my song “too much”",
+  },
 };
