@@ -74,7 +74,7 @@ export const REPOSITORIES: Repo[] = [
     primaryLanguage: "JavaScript",
     stars: 0,
     forks: 0,
-    pushedAt: "2026-12-20T10:21:58Z",
+    pushedAt: "2026-12-20T14:33:08Z",
     updatedAt: "2026-12-20T10:22:02Z",
     topics: ["browser-game", "canvas", "game", "javascript", "music-game", "pixel-art", "puzzle-game", "web-audio-api"],
     archived: false,
@@ -210,10 +210,10 @@ export const LATEST_COMMITS: Record<string, Commit> = {
     committedAt: "2026-08-25T19:43:41Z",
   },
   "son-kaset": {
-    sha: "8db1cfb73b6a4c4115741e62277e801719cb4e99",
-    message: "README: link to the live game",
-    url: "https://github.com/dlrztrk00/son-kaset/commit/8db1cfb73b6a4c4115741e62277e801719cb4e99",
-    committedAt: "2026-12-20T10:21:51Z",
+    sha: "01642b51f42155210eb8d94df426c1859879d2e3",
+    message: "Repair table with tools, hints, a fuller room that lights up object by object",
+    url: "https://github.com/dlrztrk00/son-kaset/commit/01642b51f42155210eb8d94df426c1859879d2e3",
+    committedAt: "2026-12-20T14:33:05Z",
   },
   "songprint": {
     sha: "8d21a495b077482fdac2742c25eaa446a60ca628",

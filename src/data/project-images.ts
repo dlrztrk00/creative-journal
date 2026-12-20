@@ -38,7 +38,7 @@ export const PROJECT_IMAGES: Record<string, ProjectImage> = {
   },
   "son-kaset": {
     src: asset("/projects/son-kaset.jpg"),
-    alt: "Son Kaset: a grey pixel-art room with colour spreading out from a tape deck as it plays, and a cassette with legs standing beside it.",
+    alt: "Son Kaset: a grey pixel-art room where the plant, a painting, the books, the radio, the armchair with a cat and the lamp have their colour back, and a cassette with legs dancing to the music.",
     ratio: "1600 / 900",
     caption: "fig. 01 — the colour coming back",
   },
